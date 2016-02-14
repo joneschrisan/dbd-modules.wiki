@@ -31,17 +31,17 @@ Copy *vhost_dbd.load* to ```/etc/apache2/mods-available/```
 # cp -v vhost_dbd.load /etc/apache2/mods-available/
 ```
 
-Enable module
+*Other distros need explanation*
+
+#### Enable module
 
 ```
 # a2enmod dbd
 # a2enmod vhost_dbd
 ```
 
-Restart apache2
+#### Restart apache2
 
 ```
 # /etc/init.d/apache2 restart
 ```
-
-*Other distros need explanation*
