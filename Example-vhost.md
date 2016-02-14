@@ -8,7 +8,7 @@
     DBDriver mysql
     DBDParams host=localhost,user=my_non_root_user,pass=my_password,dbname=apache
  
-    DBDocRoot "SELECT DocumentRoot FROM apache WHERE ServerName = %s"  HOSTNAME
+    DBDocRoot "SELECT DocumentRoot FROM apache WHERE ServerName = %s AND ssl = 'N'"  HOSTNAME
 </VirtualHost>
 ```
 
