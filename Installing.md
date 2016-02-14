@@ -2,12 +2,14 @@
 
 ## Linux
 
-### Install apache2-dev
+### Install apache2-dev, apr-util1 and dbd_mysql
 
 #### Aptitude
 
 ```
 # apt-get install apache2-dev
+# apt-get install libaprutil1
+# apt-get install libaprutil1-dbd-mysql
 ```
 
 #### Yum
@@ -34,6 +36,7 @@ Copy *vhost_dbd.load* to ```/etc/apache2/mods-available/```
 Enable module
 
 ```
+# a2enmod dbd
 # a2enmod vhost_dbd
 ```
 
