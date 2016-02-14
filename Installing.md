@@ -7,9 +7,7 @@
 #### Aptitude
 
 ```
-# apt-get install apache2-dev
-# apt-get install libaprutil1
-# apt-get install libaprutil1-dbd-mysql
+# apt-get install apache2-dev libaprutil1 libaprutil1-dbd-mysql
 ```
 
 #### Yum
