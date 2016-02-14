@@ -1,5 +1,6 @@
 # Example vhost file
 
+```
 <VirtualHost *:80>
     ServerName *
     DocumentRoot "/var/www/html"
@@ -9,3 +10,4 @@
  
     DBDocRoot "SELECT DocumentRoot FROM apache WHERE ServerName = %s"  HOSTNAME
 </VirtualHost>
+```
